@@ -1,0 +1,122 @@
+
+#root {
+  width: 100%;
+}
+
+.container {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #2563eb;
+}
+
+.header h1 {
+  font-size: 28px;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.input-section label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: 600;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.result-section {
+  background: #eff6ff;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.result-section h2 {
+  color: #1e3a8a;
+}
+
+.result-card {
+  background: #2563eb;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.result-card h1 {
+  font-size: 27px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+.placeholder {
+  color: #64748b;
+}
+
+@media (max-width: 650px) {
+  .calculator {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    margin: 15px;
+    padding: 20px;
+  }
+}
